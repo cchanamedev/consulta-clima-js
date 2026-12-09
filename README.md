@@ -8,7 +8,7 @@ Este proyecto forma parte de mi aprendizaje de JavaScript y está enfocado en la
 
 ## 🚀 Demo
 
-🔗 [Ver aplicación en GitHub Pages](https://cristhianychr.github.io/consulta-clima-js/)
+🔗 [Ver aplicación en GitHub Pages](https://codeyotedev.github.io/consulta-clima-js/)
 
 ## 📸 Vista previa
 
@@ -91,7 +91,7 @@ consulta-clima-js/
 1. Clona el repositorio:
 
    ```bash
-   git clone https://github.com/cristhianychr/consulta-clima-js.git
+   git clone https://github.com/codeyotedev/consulta-clima-js.git
    ```
 
 2. Accede a la carpeta:
